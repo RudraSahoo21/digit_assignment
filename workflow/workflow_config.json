@@ -3,7 +3,7 @@
   "businessService": "ADVOCATE",
   "states": [
     { "state": "INITIATED", "actions": ["VERIFY"] },
-    { "state": "DOCUMENT_VERIFIED", "actions": ["APPROVE", "REJECT"] },
+    { "state": "VERIFIED", "actions": ["APPROVE", "REJECT"] },
     { "state": "APPROVED", "actions": [] },
     { "state": "REJECTED", "actions": [] }
   ]

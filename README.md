@@ -17,9 +17,9 @@ IDGEN_URL=
 WORKFLOW_URL=
 
 ## APIs
-POST /advocate/_create
-POST /advocate/_update
-POST /advocate/_search
+POST /adv/create
+POST /adv/update
+POST /adv/search
 
 ## Notes
 - Replace URLs with actual DIGIT services for full compliance

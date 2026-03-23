@@ -1,7 +1,7 @@
 openapi: 3.0.0
 
 info:
-  title: DIGIT Advocate API
+  title: DIGIT ADVOCATE API
   version: 1.0.0
   description: DIGIT compliant Advocate Registration APIs
 
@@ -10,7 +10,7 @@ servers:
 
 paths:
 
-  /advocate/_create:
+  /adv/create:
     post:
       summary: Create Advocate
       tags:
@@ -27,9 +27,9 @@ paths:
                 ver: "1.0"
                 action: create
               Advocate:
-                name: Ramesh Kumar
-                mobileNumber: "9876543210"
-                email: test@mail.com
+                name: Arjit Singh
+                mobileNumber: "9861769707"
+                email: Arjitt@mail.com
                 tenantId: od
       responses:
         '200':
@@ -39,7 +39,7 @@ paths:
               schema:
                 $ref: '#/components/schemas/AdvocateResponse'
 
-  /advocate/_update:
+  /adv/update:
     post:
       summary: Update Advocate
       tags:
@@ -58,7 +58,7 @@ paths:
               schema:
                 $ref: '#/components/schemas/AdvocateResponse'
 
-  /advocate/_search:
+  /adv/search:
     post:
       summary: Search Advocate
       tags:
@@ -74,7 +74,7 @@ paths:
                 apiId: Rainmaker
                 ver: "1.0"
                 action: search
-              mobileNumber: "9876543210"
+              mobileNumber: "9861769707"
       responses:
         '200':
           description: Advocate List
@@ -126,7 +126,7 @@ components:
           type: string
           enum:
             - INITIATED
-            - DOCUMENT_VERIFIED
+            - VERIFIED
             - APPROVED
             - REJECTED
         tenantId:

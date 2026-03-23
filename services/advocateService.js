@@ -43,8 +43,8 @@ exports.create = async (req) => {
 
     await advocate.save();
 
-    // 🔥 Kafka Persister Simulation
-    kafka.publish("save-advocate", {
+    //  Kafka Persister Simulation
+    kafka.publish("save-adv", {
       RequestInfo: req.RequestInfo,
       Advocate: advocate
     });
@@ -93,7 +93,7 @@ exports.update = async (req) => {
     await advocate.save();
 
     // Kafka event
-    kafka.publish("update-advocate", {
+    kafka.publish("update-adv", {
       RequestInfo: req.RequestInfo,
       Advocate: advocate
     });

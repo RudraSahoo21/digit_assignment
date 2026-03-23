@@ -3,7 +3,7 @@ serviceMaps:
   mappings:
     - version: 1.0
       description: Save advocate
-      fromTopic: save-advocate
+      fromTopic: save-adv
       isTransaction: true
 
 // =============================
@@ -11,7 +11,7 @@ serviceMaps:
 // =============================
 serviceMaps:
   mappings:
-    - topic: save-advocate
+    - topic: save-adv
       indexes:
         - name: advocate-index
 
@@ -25,7 +25,7 @@ serviceMaps:
       "name": "Create",
       "request": {
         "method": "POST",
-        "url": "http://localhost:3000/advocate/_create",
+        "url": "http://localhost:3000/adv/create",
         "body": {
           "mode": "raw",
           "raw": "{ \"name\": \"Test\", \"mobileNumber\": \"9999999999\", \"tenantId\": \"od\" }"
